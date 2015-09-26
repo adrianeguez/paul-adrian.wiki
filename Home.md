@@ -4,4 +4,6 @@ Welcome to the paul-adrian wiki!
 
 ## Amigos
 
+[Wiki Page](http://adrianeguez.github.io/paul-adrian)
+
 ### Mios
